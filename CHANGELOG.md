@@ -19,6 +19,16 @@ PGM is made by:
 
 ---
 
+## v1.20.74 — 2026-12-01
+
+- **Olbryn's bloodline spells (poker v3.37.189 sync).** Toby ruled that Olbryn's odd elemental bloodline spells
+  should be lightning, time and teleport spells, and Josh picked them. Olbryn's bloodline now gives him Shocking
+  Grasp, Scorching Ray, Haste, Dimension Door, Teleport, Chain Lightning, Elemental Body, Stormbolts and Time
+  Stop. Any other sorcerer with the elemental bloodline keeps the rulebook's list.
+- **New spell: Stormbolts** (Advanced Player's Guide, 8th level). Lightning strikes up to 6 foes for 1d8 per
+  caster level (max 20d8). Fortitude halves it; a foe that fails is also stunned for a round. Clerics, oracles,
+  druids, wizards and sorcerers can take it.
+
 ## v1.20.73 — 2026-11-19
 
 - **Bloodragers get their own bloodline powers (poker v3.37.188 sync).** A bloodrager used to borrow the

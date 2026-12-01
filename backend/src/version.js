@@ -935,8 +935,14 @@
 //                    ones always). 39 of the 60 powers are in the engine, 21 are listed as 'not yet'. Bloodline bonus
 //                    spells that live only in a class kit (Bless, Haste, Mage Armor...) are found now. The shim's own
 //                    _partySaveMod reads the bloodline save bonuses (it never did).
+//  1.20.74 2026-12-01 OLBRYN'S BLOODLINE SPELLS ARE JOSH'S PICKS (poker v3.37.189 sync; Toby's ruling, Josh's choices):
+//                    for Olbryn on the elemental bloodline the bonus spells are Shocking Grasp, Scorching Ray, Haste,
+//                    Dimension Door, Teleport, Chain Lightning, Elemental Body, Stormbolts and Time Stop
+//                    (bloodlines.js BONUS_SPELL_SWAPS, read through bonusSpellsFor). Other elemental sorcerers keep the
+//                    book list. NEW SPELL: Stormbolts (APG 8th: 1d8 electricity per level on up to 6 foes, Fortitude
+//                    half, a failed save stuns a round) on the cleric, oracle, druid, wizard and sorcerer lists.
 // HEADLINE — a very succinct (one or two sentence) PLAYER-FACING summary of the LATEST version.
 // Rewrite it with every bump; keep it short.
-const VERSION = '1.20.73';
-const HEADLINE = 'Bloodragers get their own bloodline powers from the Advanced Class Guide (poker v3.37.188 sync).';
+const VERSION = '1.20.74';
+const HEADLINE = 'Olbryn\'s bloodline spells are now lightning, time and teleport spells, and Stormbolts joins the game (poker v3.37.189 sync).';
 module.exports = { VERSION, HEADLINE };
