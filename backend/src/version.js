@@ -941,8 +941,11 @@
 //                    (bloodlines.js BONUS_SPELL_SWAPS, read through bonusSpellsFor). Other elemental sorcerers keep the
 //                    book list. NEW SPELL: Stormbolts (APG 8th: 1d8 electricity per level on up to 6 foes, Fortitude
 //                    half, a failed save stuns a round) on the cleric, oracle, druid, wizard and sorcerer lists.
+//  1.20.75 2026-12-01 TIME STOP'S FREE CASTINGS END WITH THE TURN (poker v3.37.190 sync): castings left unused when the
+//                    turn ended on a weapon attack were still free on a later turn. The window is stamped with its
+//                    round and closes when the round changes.
 // HEADLINE — a very succinct (one or two sentence) PLAYER-FACING summary of the LATEST version.
 // Rewrite it with every bump; keep it short.
-const VERSION = '1.20.74';
-const HEADLINE = 'Olbryn\'s bloodline spells are now lightning, time and teleport spells, and Stormbolts joins the game (poker v3.37.189 sync).';
+const VERSION = '1.20.75';
+const HEADLINE = 'Time Stop\'s unused free castings now end with your turn (poker v3.37.190 sync).';
 module.exports = { VERSION, HEADLINE };

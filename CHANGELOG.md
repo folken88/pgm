@@ -19,6 +19,12 @@ PGM is made by:
 
 ---
 
+## v1.20.75 — 2026-12-01
+
+- **Time Stop fix (poker v3.37.190 sync).** Time Stop gives you a few free castings this turn. If you did not
+  use them all and ended your turn with a weapon attack, the leftovers were still free on a later turn. They
+  now end with the turn you cast Time Stop in.
+
 ## v1.20.74 — 2026-12-01
 
 - **Olbryn's bloodline spells (poker v3.37.189 sync).** Toby ruled that Olbryn's odd elemental bloodline spells
